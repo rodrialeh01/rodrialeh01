@@ -99,8 +99,8 @@ When I'm not coding, you'll probably find me gaming 🎮.
 <div align="center">
 
 <a href="https://rodrialeh01.github.io"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=astro&logoColor=4ade80" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=4ade80" alt="LinkedIn" /></a>
-<a href="https://discord.com/users/YOUR-DISCORD-ID"><img src="https://img.shields.io/badge/Discord-rodri.aleh-0d1117?style=for-the-badge&logo=discord&logoColor=4ade80" alt="Discord" /></a>
+<a href="https://www.linkedin.com/in/rodrialeh01/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=4ade80" alt="LinkedIn" /></a>
+<a href="https://discord.com/users/528432917509046302"><img src="https://img.shields.io/badge/Discord-rodri.aleh-0d1117?style=for-the-badge&logo=discord&logoColor=4ade80" alt="Discord" /></a>
 <a href="https://www.instagram.com/rodri.aleh/"><img src="https://img.shields.io/badge/Instagram-rodri.aleh-0d1117?style=for-the-badge&logo=instagram&logoColor=4ade80" alt="Instagram" /></a>
 
 <br/><br/>
