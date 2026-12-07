@@ -13,7 +13,7 @@
 
 ---
 
-### 🕹️ Player info
+### 🕹️ Developer info
 
 I'm a **Systems Engineer** from Guatemala City 🇬🇹 who enjoys building backends that just *work*, keeping databases healthy, and shipping to the cloud. I currently build and support platforms for the insurance sector, and I'm leveling up toward **DevOps**.
 
@@ -55,10 +55,7 @@ I'm a **Systems Engineer** from Guatemala City 🇬🇹 who enjoys building back
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rodrialeh01&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodrialeh01&layout=compact&hide_border=true&bg_color=0d1117&title_color=4ade80&text_color=c9d1d9&exclude_repo=rodrialeh01&hide=jupyter%20notebook" alt="Top languages" />
-
-<sub>Top languages only reflect my public repos, not my skill level.</sub>
+<img src="https://streak-stats.demolab.com?user=rodrialeh01&hide_border=true&background=0D1117&ring=4ADE80&fire=4ADE80&currStreakNum=FFFFFF&currStreakLabel=4ADE80&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 
 </div>
 
